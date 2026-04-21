@@ -1,0 +1,2 @@
+# Albedo-Scan
+Manhwa

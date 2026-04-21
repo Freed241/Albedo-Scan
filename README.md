@@ -1,6 +1,4 @@
 # Albedo-Scan
-Manhwa
-index.html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
